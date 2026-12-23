@@ -16,7 +16,7 @@ import type { MotionConfig } from './MotionProvider';
 import { distance, duration, easing, spring, stagger } from './tokens';
 
 /**
- * Web only. In our test (Reanimated 4.7.1, react-native-web 0.21) an entering
+ * Web only. In a test (Reanimated 4.7.1, react-native-web 0.21) an entering
  * animation built with `withInitialValues` left its element pinned with
  * `position: absolute` after it finished, so a later list change left gaps.
  * The stock builders do not do this, so web gets a plain fade.
